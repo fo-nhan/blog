@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fo-nhan.github.io/blog/sitemap.xml
